@@ -50,8 +50,8 @@ This did not work for me I tried to look up tutorials and more tips about this b
 | 02 | Miles to Feet | miles = 2.0 | 10560 |  | BAD |
 | 03 | Feet to Miles | feet = 5280 | 1.0 | 1 | Done | 
 | 04 | Feet to Miles | feet = 10560 | 2.0 | 2 | Done | 
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | BAD |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | BAD |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | Done |
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | Done |
 | 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | Done | 
 | 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | Done |
 | 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | BAD |
