@@ -51,12 +51,12 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 04 | Feet to Miles | feet = 10560 | 2.0 | 2 | Done | 
 | 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | BAD |
 | 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | BAD |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1 | Done | 
-| 08 | Metres to Miles | metres = 3218.69 | 2.0 |  | BAD |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | Done | 
+| 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | Done |
 | 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | BAD |
 | 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | BAD |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | BAD |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | BAD |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | Done |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | Done |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
