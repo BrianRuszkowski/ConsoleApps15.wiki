@@ -67,8 +67,8 @@ This did not work for me I tried to look up tutorials and more tips about this b
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add more unit conversions
+2. Add a more user friendly code where if they enter the wrong measurement it brings them back to start
+3. Add more choices to go from distance converters to unit converters such as liters and milliliters 
+4. Make a different layout for the distance converter so that it attracts people towards it
+5. Add more inputs where the user can either enter a number or a unit to convert to and from
