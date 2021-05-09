@@ -55,8 +55,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement, One of the improvements for the BMI could be to use different measurements that are suited to other people
+2. Improvement, Being able to put your age in the BMI Calculator so that you can get a more suited result
+3. Improvement, Add an ethnic group option so that the Bame message pops up only for the users that are within the category 
+4. Improvement, at the end of the result, if you are overweight, overweight or underweight you can show the calorie intake you need to gain or loose weight
+5. Improvement, add an option for activity and calorie intake so that the result can tell you if you need to do more activity or have higher or lower calorie intake
