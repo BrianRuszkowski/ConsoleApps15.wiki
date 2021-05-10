@@ -51,6 +51,28 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | Done |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | Done |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 | Done | 
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 | Done | 
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | Done |
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | Done |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | Done | 
+| 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | Done |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | Done |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | Done |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | Done |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | Done |
+| 13 | Miles to Feet | miles = 1.0 | 5280 | 5280 | Done |
+| 14 | Miles to Feet | miles = 2.0 | 10560 | 10560 | Done |
+| 15 | Feet to Miles | feet = 5280 | 1.0 | 1 | Done | 
+| 16 | Feet to Miles | feet = 10560 | 2.0 | 2 | Done | 
+| 17 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | Done |
+| 18 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | Done |
+| 19 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | Done | 
+| 20 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | Done |
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
