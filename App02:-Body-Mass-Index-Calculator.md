@@ -39,12 +39,13 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
 
-*Please replace these examples*    
-![BMI Calculator]
+[BMI Calculator]
+
 (https://gyazo.com/ab0e71b26f30f1b587fa2630db3f360f)
-(https://gyazo.com/af3108aa468b31c773dba4c82fa6cde2)    
+(https://gyazo.com/af3108aa468b31c773dba4c82fa6cde2)  
+  
 ### Web Screen Shots (12 Marks)
-*Please replace these examples*    
+N/A    
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
