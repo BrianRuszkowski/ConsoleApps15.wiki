@@ -54,26 +54,26 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 |  |  |  |
-| 02 | Miles to Feet | miles = 2.0 |  |  |  |
-| 03 | Feet to Miles | feet = 5280 |  |  |  | 
-| 04 | Feet to Miles | feet = 10560 |  |  |  | 
-| 05 | Miles to Metres | miles = 1.0 |  |  |  |
-| 06 | Miles to Metres | miles = 2.0 |  |  |  |
-| 07 | Metres to Miles | metres = 1609.34 |  |  |  | 
-| 08 | Metres to Miles | metres = 3218.69 |  |  |  |
-| 09 | Metres to Feet | metres = 1.0 |  |  |  |
-| 10 | Metres to Feet | metres = 2.0 |  |  |  |
-| 11 | Feet to Metres | feet = 3.28084 |  |  |  |
-| 12 | Feet to Metres | feet = 6.56168 |  |  |  |
-| 13 | Miles to Feet | miles = 1.0 |  |  |  |
-| 14 | Miles to Feet | miles = 2.0 |  |  |  |
-| 15 | Feet to Miles | feet = 5280 |  |  |  | 
-| 16 | Feet to Miles | feet = 10560 |  |  |  | 
-| 17 | Miles to Metres | miles = 1.0 |  |  |  |
-| 18 | Miles to Metres | miles = 2.0 |  |  |  |
-| 19 | Metres to Miles | metres = 1609.34 |  |  |  | 
-| 20 | Metres to Miles | metres = 3218.69 |  |  |  |
+| 01 |  |  |  |  |  |
+| 02 |  |  |  |  |  |
+| 03 |  |  |  |  |  | 
+| 04 |  |  |  |  |  | 
+| 05 |  |  |  |  |  |
+| 06 |  |  |  |  |  |
+| 07 |  |  |  |  |  | 
+| 08 |  |  |  |  |  |
+| 09 |  |  |  |  |  |
+| 10 |  |  |  |  |  |
+| 11 |  |  |  |  |  |
+| 12 |  |  |  |  |  |
+| 13 |  |  |  |  |  |
+| 14 |  |  |  |  |  |
+| 15 |  |  |  |  |  | 
+| 16 |  |  |  |  |  | 
+| 17 |  |  |  |  |  |
+| 18 |  |  |  |  |  |
+| 19 |  |  |  |  |  | 
+| 20 |  |  |  |  |  |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
