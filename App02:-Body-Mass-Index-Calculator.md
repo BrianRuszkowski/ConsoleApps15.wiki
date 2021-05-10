@@ -40,7 +40,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 4. Displaying a message to BAME groups    
 
 *Please replace these examples*    
-![BMI Calculator](![](https://gyazo.com/ab0e71b26f30f1b587fa2630db3f360f))    
+![BMI Calculator](![]( https://gyazo.com/ab0e71b26f30f1b587fa2630db3f360f ))    
 ### Web Screen Shots (12 Marks)
 *Please replace these examples*    
 ### BMI Chart Used
