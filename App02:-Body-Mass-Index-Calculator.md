@@ -41,7 +41,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 *Please replace these examples*    
 ![BMI Calculator]
-(https://gyazo.com/ab0e71b26f30f1b587fa2630db3f360f)    
+(https://gyazo.com/ab0e71b26f30f1b587fa2630db3f360f)
+(https://gyazo.com/af3108aa468b31c773dba4c82fa6cde2)    
 ### Web Screen Shots (12 Marks)
 *Please replace these examples*    
 ### BMI Chart Used
