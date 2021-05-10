@@ -54,16 +54,16 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 |  |  |  |  |  |
-| 02 |  |  |  |  |  |
-| 03 |  |  |  |  |  | 
-| 04 |  |  |  |  |  | 
-| 05 |  |  |  |  |  |
-| 06 |  |  |  |  |  |
-| 07 |  |  |  |  |  | 
-| 08 |  |  |  |  |  |
-| 09 |  |  |  |  |  |
-| 10 |  |  |  |  |  |
+| 01 | 5'0 Inches 45.5kg |  |  |  |  |
+| 02 | 5'5 Inches 50kg |  |  |  |  | 
+| 03 | 5'5 Inches 68.2kg |  |  |  |  | 
+| 04 | 5'5 Inches 82kg |  |  |  |  |
+| 05 | 5'5 Inches 98kg |  |  |  |  |
+| 06 | 6'0 Inches 46kg |  |  |  |  | 
+| 07 | 6'0 Inches 65kg |  |  |  |  |
+| 08 | 6'0 Inches 100kg |  |  |  |  |
+| 09 | 6'4 Inches 50kg |  |  |  |  |
+| 10 | 6'4 Inches 72kg |  |  |  |  |
 | 11 |  |  |  |  |  |
 | 12 |  |  |  |  |  |
 | 13 |  |  |  |  |  |
