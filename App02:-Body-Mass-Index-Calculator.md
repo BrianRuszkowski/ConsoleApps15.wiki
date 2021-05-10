@@ -54,26 +54,26 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | 5'0 Inches 45.5kg |  |  |  |  |
-| 02 | 5'5 Inches 50kg |  |  |  |  | 
-| 03 | 5'5 Inches 68.2kg |  |  |  |  | 
-| 04 | 5'5 Inches 82kg |  |  |  |  |
-| 05 | 5'5 Inches 98kg |  |  |  |  |
-| 06 | 6'0 Inches 46kg |  |  |  |  | 
-| 07 | 6'0 Inches 65kg |  |  |  |  |
-| 08 | 6'0 Inches 100kg |  |  |  |  |
-| 09 | 6'4 Inches 50kg |  |  |  |  |
-| 10 | 6'4 Inches 72kg |  |  |  |  |
-| 11 |  |  |  |  |  |
-| 12 |  |  |  |  |  |
-| 13 |  |  |  |  |  |
-| 14 |  |  |  |  |  |
-| 15 |  |  |  |  |  | 
-| 16 |  |  |  |  |  | 
-| 17 |  |  |  |  |  |
-| 18 |  |  |  |  |  |
-| 19 |  |  |  |  |  | 
-| 20 |  |  |  |  |  |
+| 01 | 5'0 Feet 7 stone, 2 lb | 5'0 Feet 7 stone, 2 lb |  |  |  |
+| 02 | 5'5 Feet 7 stone, 12 lb | 5'5 Feet 7 stone, 12 lb |  |  |  | 
+| 03 | 5'5 Feet 10 stone, 10 lb | 5'5 Feet 10 stone, 10 lb |  |  |  | 
+| 04 | 5'5 Feet 12 stone, 12 lb | 5'5 Feet 12 stone, 12 lb |  |  |  |
+| 05 | 5'5 Feet 15 stone, 6 lb | 5'5 Feet 15 stone, 6 lb |  |  |  |
+| 06 | 6'0 Feet 7 stone, 3 lb | 6'0 Feet 7 stone, 3 lb |  |  |  | 
+| 07 | 6'0 Feet 10 stone, 3 lb | 6'0 Feet 10 stone, 3 lb |  |  |  |
+| 08 | 6'0 Feet 15 stone, 10 lb | 6'0 Feet 15 stone, 10 lb |  |  |  |
+| 09 | 6'4 Feet 7 stone, 12 lb | 6'4 Feet 7 stone, 12 lb |  |  |  |
+| 10 | 6'4 Feet 11 stone, 4 lb | 6'4 Feet 11 stone, 4 lb |  |  |  |
+| 11 | 1.5 Metres 45.5kg | 1.5 Metres 45.5kg | 20.22 | 20.22 | Done |
+| 12 | 1.6 Metres 50kg | 1.6 Metres 50kg | 19.53 | 19.53 | Done |
+| 13 | 1.6 Metres 68.2kg | 1.6 Metres 68.2kg | 26.64 | 26.64 | Done |
+| 14 | 1.6 Metres 82kg | 1.6 Metres 82kg | 32.03 | 32.03 | Done |
+| 15 | 1.6 Metres 98kg | 1.6 Metres 98kg | 38.28 | 38.28 | Done | 
+| 16 | 1.8 Metres 46kg | 1.8 Metres 46kg | 14.20 | 14.20 | Done | 
+| 17 | 1.8 Metres 65kg | 1.8 Metres 65kg | 20.06 | 20.06 | Done |
+| 18 | 1.8 Metres 100kg | 1.8 Metres 100kg | 30.86 | 30.86 | Done |
+| 19 | 1.9 Metres 50kg | 1.9 Metres 50kg | 13.85 | 13.85 | Done | 
+| 20 | 1.9 Metres 72kg | 1.9 Metres 72kg | 19.94 | 19.94 | Done |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
