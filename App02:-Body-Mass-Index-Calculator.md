@@ -54,16 +54,16 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | 5'0 Feet 7 stone, 2 lb | 5'0 Feet 7 stone, 2 lb |  |  |  |
-| 02 | 5'5 Feet 7 stone, 12 lb | 5'5 Feet 7 stone, 12 lb |  |  |  | 
-| 03 | 5'5 Feet 10 stone, 10 lb | 5'5 Feet 10 stone, 10 lb |  |  |  | 
-| 04 | 5'5 Feet 12 stone, 12 lb | 5'5 Feet 12 stone, 12 lb |  |  |  |
-| 05 | 5'5 Feet 15 stone, 6 lb | 5'5 Feet 15 stone, 6 lb |  |  |  |
-| 06 | 6'0 Feet 7 stone, 3 lb | 6'0 Feet 7 stone, 3 lb |  |  |  | 
-| 07 | 6'0 Feet 10 stone, 3 lb | 6'0 Feet 10 stone, 3 lb |  |  |  |
-| 08 | 6'0 Feet 15 stone, 10 lb | 6'0 Feet 15 stone, 10 lb |  |  |  |
-| 09 | 6'4 Feet 7 stone, 12 lb | 6'4 Feet 7 stone, 12 lb |  |  |  |
-| 10 | 6'4 Feet 11 stone, 4 lb | 6'4 Feet 11 stone, 4 lb |  |  |  |
+| 01 | 5'0 Feet 7 stone, 2 lb | 5'0 Feet 7 stone, 2 lb | 19.6 | 19.6 | Done |
+| 02 | 5'5 Feet 7 stone, 12 lb | 5'5 Feet 7 stone, 12 lb | 18.3 | 18.3 | Done | 
+| 03 | 5'5 Feet 10 stone, 10 lb | 5'5 Feet 10 stone, 10 lb | 24.9 | 24.9 | Done | 
+| 04 | 5'5 Feet 12 stone, 12 lb | 5'5 Feet 12 stone, 12 lb | 29.9 | 29.9 | Done |
+| 05 | 5'5 Feet 15 stone, 6 lb | 5'5 Feet 15 stone, 6 lb | 35.9 | 35.9 | Done |
+| 06 | 6'0 Feet 7 stone, 3 lb | 6'0 Feet 7 stone, 3 lb | 13.6 | 13.6 | Done | 
+| 07 | 6'0 Feet 10 stone, 3 lb | 6'0 Feet 10 stone, 3 lb | 19.3 | 19.3 | Done |
+| 08 | 6'0 Feet 15 stone, 10 lb | 6'0 Feet 15 stone, 10 lb | 29.8 | 29.8 | Done |
+| 09 | 6'4 Feet 7 stone, 12 lb | 6'4 Feet 7 stone, 12 lb | 13.3 | 13.3 | Done |
+| 10 | 6'4 Feet 11 stone, 4 lb | 6'4 Feet 11 stone, 4 lb | 19.2 | 19.2 | Done |
 | 11 | 1.5 Metres 45.5kg | 1.5 Metres 45.5kg | 20.22 | 20.22 | Done |
 | 12 | 1.6 Metres 50kg | 1.6 Metres 50kg | 19.53 | 19.53 | Done |
 | 13 | 1.6 Metres 68.2kg | 1.6 Metres 68.2kg | 26.64 | 26.64 | Done |
