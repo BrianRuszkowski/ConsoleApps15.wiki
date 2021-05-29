@@ -33,8 +33,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Extension, We could
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extension, for the future I could add different marks for different levels for courses with Masters Degree or for different courses 
+2. Improvement, In the future I could add different types of marks for different courses 
+3. Extension, In the future I could add what type, of course, the student has enrolled in and what type of grades they got for their modules
+4. Extension, Allowing to enroll students on a course via the program 
+5. Improvement, when all modules are completed or if partial modules are completed they could be marked as completed or passed dependent on the grade
